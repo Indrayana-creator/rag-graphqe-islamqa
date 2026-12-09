@@ -4,6 +4,9 @@ A retrieval-augmented question answering (RAG) system for an Indonesian IslamQA 
 
 Final project for *Kapita Selekta Sains Data*, Data Science Technology, Faculty of Advanced Technology and Multidiscipline (FTMM), Universitas Airlangga (Group 8, Topic 4, odd semester 2026/2027).
 
+![Streamlit prototype](figures/app_screenshot.png)
+<p align="center"><i>Streamlit prototype: grounded answer with clickable source citations (UNAIR theme).</i></p>
+
 ![Pipeline](figures/Fig_pipeline.png)
 
 ## Key findings
