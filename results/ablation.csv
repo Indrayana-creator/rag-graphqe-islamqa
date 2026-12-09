@@ -1,0 +1,13 @@
+varian,query_set,MRR@10,R@10
+BM25 (tanpa QE),original,0.6888,0.855
+BM25 (tanpa QE),paraphrase,0.3439,0.6333
++ Graph QE tanpa skor konteks (m tetangga per kata),original,0.6854,0.845
++ Graph QE tanpa skor konteks (m tetangga per kata),paraphrase,0.3385,0.6
+"+ Graph QE (konteks), τ terbaik",original,0.6839,0.8425
+"+ Graph QE (konteks), τ terbaik",paraphrase,0.3437,0.6
+"+ Graph QE, τ terbaik − 0.1 (ambang longgar)",original,0.6852,0.8425
+"+ Graph QE, τ terbaik − 0.1 (ambang longgar)",paraphrase,0.3503,0.6333
+"+ Graph QE, τ terbaik + 0.1 (ambang ketat)",original,0.6829,0.85
+"+ Graph QE, τ terbaik + 0.1 (ambang ketat)",paraphrase,0.3515,0.6167
++ Graph QE + Dense LSA (RRF),original,0.6021,0.82
++ Graph QE + Dense LSA (RRF),paraphrase,0.3619,0.5833

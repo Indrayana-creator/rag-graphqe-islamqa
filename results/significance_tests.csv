@@ -1,0 +1,25 @@
+chunking,query_set,A,B,ΔMRR (A−B),A menang,B menang,p-value
+record,original,BM25+Graph QE (usulan),BM25,-0.0048,6,20,0.0179
+record,original,Hybrid GraphQE+LSA (usulan),Hybrid BM25+LSA,-0.004,15,17,0.3316
+record,original,BM25+Graph QE (usulan),BM25+W2V-kNN QE,0.0021,21,13,0.4723
+record,original,BM25+Graph QE (usulan),BM25+RM3,-0.0011,26,32,0.707
+record,original,Hybrid GraphQE+mE5 (usulan),Hybrid BM25+mE5,-0.0097,8,19,0.0109
+record,original,Dense mE5,BM25,-0.108,72,130,0.0
+record,paraphrase,BM25+Graph QE (usulan),BM25,-0.0002,5,6,0.6888
+record,paraphrase,Hybrid GraphQE+LSA (usulan),Hybrid BM25+LSA,-0.0065,3,6,0.3428
+record,paraphrase,BM25+Graph QE (usulan),BM25+W2V-kNN QE,-0.0176,3,4,0.2359
+record,paraphrase,BM25+Graph QE (usulan),BM25+RM3,-0.0048,7,8,0.7761
+record,paraphrase,Hybrid GraphQE+mE5 (usulan),Hybrid BM25+mE5,-0.002,2,4,0.6002
+record,paraphrase,Dense mE5,BM25,0.0924,30,13,0.085
+chunk,original,BM25+Graph QE (usulan),BM25,-0.0013,6,12,0.2948
+chunk,original,Hybrid GraphQE+LSA (usulan),Hybrid BM25+LSA,-0.0036,16,19,0.4184
+chunk,original,BM25+Graph QE (usulan),BM25+W2V-kNN QE,-0.0015,14,12,0.8388
+chunk,original,BM25+Graph QE (usulan),BM25+RM3,0.0075,28,17,0.0367
+chunk,original,Hybrid GraphQE+mE5 (usulan),Hybrid BM25+mE5,0.001,12,12,0.8972
+chunk,original,Dense mE5,BM25,-0.0888,67,114,0.0001
+chunk,paraphrase,BM25+Graph QE (usulan),BM25,-0.0086,7,12,0.2856
+chunk,paraphrase,Hybrid GraphQE+LSA (usulan),Hybrid BM25+LSA,-0.0096,3,9,0.3426
+chunk,paraphrase,BM25+Graph QE (usulan),BM25+W2V-kNN QE,-0.0289,2,8,0.0461
+chunk,paraphrase,BM25+Graph QE (usulan),BM25+RM3,-0.0079,7,10,0.4774
+chunk,paraphrase,Hybrid GraphQE+mE5 (usulan),Hybrid BM25+mE5,-0.0113,5,8,0.3999
+chunk,paraphrase,Dense mE5,BM25,0.1961,32,10,0.0006

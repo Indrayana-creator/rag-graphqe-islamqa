@@ -1,0 +1,4 @@
+sistem,faithfulness,relevance,correctness,abstention_ok
+Ekstraktif (tanpa LLM),2.978,1.556,2.111,0.867
+LLM prompt dasar,2.911,2.044,2.6,0.911
+LLM prompt grounding,2.989,1.856,2.467,0.778

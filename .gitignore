@@ -1,0 +1,15 @@
+# data & artifacts (not shared)
+islamqa_dataset.csv
+outputs/
+*.pkl
+*.npy
+*.zip
+# secrets
+.env
+.streamlit/secrets.toml
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# catatan lokal
+PUSH_KE_GITHUB.txt

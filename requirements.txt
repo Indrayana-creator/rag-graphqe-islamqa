@@ -1,0 +1,14 @@
+PySastrawi
+rank_bm25
+gensim
+networkx
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+openpyxl
+sentence-transformers
+google-genai
+streamlit
+jupyter
